@@ -1,0 +1,21 @@
+import unittest
+
+from src import simulation, portfolio, tax_loss_harvesting, reporting
+
+
+class TestSimulationRunner(unittest.TestCase):
+    def test_simulation(self):
+        # Mocked test to simulate the full simulation flow
+        pass
+
+    def test_tax_loss_harvesting(self):
+        # Mocked test for tax loss harvesting functionality
+        pass
+
+    def test_reporting(self):
+        # Mocked test for reporting functionality
+        pass
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,7 @@
+simulations:
+  num_sims: 1000
+  years: 30
+  initial_investment: 50000
+tax_loss_harvesting:
+  enabled: true
+  threshold: 0.15

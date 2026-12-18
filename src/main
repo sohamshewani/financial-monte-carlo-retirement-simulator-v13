@@ -1,0 +1,3 @@
+if __name__ == '__main__':
+    from scripts.run_simulations import main
+    main()
